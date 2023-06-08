@@ -1,0 +1,1 @@
+Objetivo desse projeto é ser um guia de instalação da distro Linux Fedora num notebook Acer Nitro.
