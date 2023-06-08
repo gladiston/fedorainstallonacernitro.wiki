@@ -1,1 +1,1 @@
-Welcome to the fedorainstallonacernitro wiki!
+Indice
